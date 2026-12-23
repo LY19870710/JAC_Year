@@ -8,7 +8,63 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221399",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221399.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Yuhao Fang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wenzheng Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Mingyi Tan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Daming Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yanju Gu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ao Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chiyu Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Nan Qu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yang Lyu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xinghong Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yanchun Zhou",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "β-Si3N4",
       "C/SiC interface",
@@ -16,13 +72,13 @@
       "electron energy-loss near-edge structure (ELNES)",
       "Si–N bonding"
     ],
-    "abstract": "",
-    "research_area": "Other",
-    "research_area_zh": "其他",
+    "abstract": "β-Si3N4 combines attractive mechanical, thermal, and dielectric properties, yet experimental characterization of its local atomic arrangement and bonding-related electronic structure is often complicated by the sintering additives and intergranular phases present in bulk ceramics. Here, a continuous, sintering-additive-free β-Si3N4 nanolayer was formed at the C/SiC interface through reactive infiltration of molten Si into a nitrogen-containing, glucose-derived carbon framework. The nanolayer exhibits micrometer-scale lateral continuity within the examined interfacial region, with a local thickness on the order of 20 nm, providing a resolvable crystalline interior that remains accessible to site-specific atomic-scale analysis. Correlative high-angle annular dark-field scanning transmission electron microscopy (HAADF-STEM) and integrated differential phase contrast STEM (iDPC-STEM) observations along multiple crystallographic directions resolved both the projected Si framework and the light-element N sublattice, and consistently identified the characteristic ABAB stacking and corner-sharing SiN4 tetrahedral network of β-Si3N4. The N K-edge and Si L2,3-edge electron energy-loss near-edge structures (ELNES) were further examined using reference spectra and density functional theory (DFT)-based simulations. Their principal features were associated with complementary N- and Si-projected components of the hybridized unoccupied states in the tetrahedral Si–N framework. Projected densities of states (PDOS), charge-density redistribution, and band-structure calculations further revealed N-weighted occupied bonding states, predominantly Si-derived unoccupied states with finite N 2p contributions, partial charge transfer from Si to N, and directional covalent bonding. Together, these results provide correlated atomic-scale structural and bonding-sensitive spectroscopic characterization of the interfacial β-Si3N4 nanolayer, with first-principles calculations supporting the interpretation of the principal ELNES features.",
+    "research_area": "Room-Temperature, High-Temperature & UHT Structural Ceramics",
+    "research_area_zh": "室温、高温及超高温结构陶瓷",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -32,7 +88,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Yuhao Fang; Wenzheng Zhang; Mingyi Tan",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "National Key Laboratory of Science and Technology on Advanced Composites in Special Environments, Harbin Institute of Technology, Harbin 150001, China; Suzhou Laboratory, Suzhou 215000, China; School of Materials Science and Engineering, Harbin Institute of Technology, Harbin 150001, China"
@@ -43,10 +99,46 @@
     "year": 2026,
     "volume": "15",
     "issue": "11",
-    "type": "Rapid Communication",
+    "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221398",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221398.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Ziyi Hu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Shuangyin Zhu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Shisheng Lin",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Tao Pang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lingwei Zeng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Feng Huang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Daqin Chen",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "fluorophosphate glass",
       "copper ions",
@@ -54,13 +146,13 @@
       "glass filter",
       "ligand field"
     ],
-    "abstract": "",
+    "abstract": "Near-infrared (NIR) cutoff filters play a key role in imaging systems by blocking NIR interference in complementary metal-oxide-semiconductor (CMOS) sensors, thereby preventing image ghosting and distortion. However, current commercial Cu2+-doped blue glasses struggle to balance high visible transmittance with a complete NIR cutoff because of the uncontrolled formation of Cu+ and Cu2+ and the difficulty of regulating the Cu2+ ligand field. Herein, we propose a network-engineering strategy to modify the fluorophosphate glass network through alkali-metal (AM) doping. Large AM ions in the glass provide high optical basicity and an oxidizing atmosphere, resulting in a Cu2+/Cu+ ratio as high as 29.87. Meanwhile, they regulate the glass network structure to reduce the octahedral distortion of the CuO4F2 unit, leading to a redshift of the NIR cutoff wavelength. As a result, the as-prepared blue glass exhibits both high visible transmittance and an efficient NIR cutoff, outperforming its commercial counterparts. Images captured using the present blue glass show higher saturation and more realistic color reproduction without NIR light interference. This work provides a new strategy for addressing key bottlenecks in commercial blue glasses and offers an alternative material for advanced imaging.",
     "research_area": "Glass, Glass-Ceramics & Geopolymer Ceramics",
     "research_area_zh": "玻璃、玻璃陶瓷及地质聚合物陶瓷",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -70,7 +162,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Ziyi Hu; Shuangyin Zhu; Shisheng Lin",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "College of Physics and Energy, Fujian Normal University, Fuzhou 350117, China; Huzhou Key Laboratory of Materials for Energy Conversion and Storage, College of Science, Huzhou University, Huzhou 313000, China; School of Chemistry and Chemical Engineering, Key Laboratory of Theoretical Organic Chemistry and Functional Molecule of Ministry of Education, Hunan University of Science and Technology, Xiangtan 411201, China; Fujian Provincial Engineering Technology Research Center of Solar Energy Conversion and Energy Storage, Fujian Normal University, Fuzhou 350117, China; † Ziyi Hu and Shuangyin Zhu contributed equally to this work."
@@ -84,7 +176,83 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221397",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221397.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Zhichun Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Junyang Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Heng Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Haigang Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Mingyang Kong",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhe Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Libo Gao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yang Zhao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhixuan Su",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Mao Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bingbing Fan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhenyin Hai",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chenyang Xue",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Enbo Feng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Junsheng Liang",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "Al2O3 film",
       "gas–liquid phase composite",
@@ -92,13 +260,13 @@
       "electrohydrodynamic jet printing",
       "magnetron sputtering"
     ],
-    "abstract": "",
-    "research_area": "Other",
-    "research_area_zh": "其他",
+    "abstract": "Electrical insulation films are critical for the reliable operation of ultrahigh-temperature thin-film sensors (UTTSs) at elevated temperatures. However, the resistance of the insulation film easily declines at high temperatures due to the formation of oxygen vacancies and through-type defects, which will affect the long-term stability and reliability of the UTTSs. Here, we report a novel gas–liquid phase composite strategy to fabricate Al2O3 composite insulation films. An Al2O3 bottom film was first deposited by liquid-phase electrohydrodynamic jet printing, followed by the deposition of a dense Al2O3 film by magnetron sputtering. This design not only effectively repairs through-type defects in the liquid-phase film and improves overall densification but also suppresses the formation of oxygen vacancies in films. The gas-phase Al2O3 (G-Al2O3)/liquid-phase Al2O3 (L-Al2O3) composite film exhibits a smooth surface with substantially reduced microcracks and porosity. X-ray photoelectron spectroscopy reveals a significantly lower relative oxygen vacancy level in the composite films than in the pure L-Al2O3 film. Consequently, the G-Al2O3/L-Al2O3 film achieves an insulation resistance of 44 kΩ at 1400 °C, an order of magnitude higher than that of the pure L-Al2O3 film. In addition, three thermal cycles between 800 and 1200 °C demonstrate excellent repeatability of the insulation resistance within this temperature range. Practically, the Al2O3 composite films were applied to thin-film strain gauges (TFSGs), and the TFSGs exhibited excellent performance at high temperatures.",
+    "research_area": "Processing Technology (Powder, Forming, Sintering, Joining)",
+    "research_area_zh": "工艺技术 (粉体、成型、烧结、连接等)",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -108,7 +276,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Zhichun Liu; Junyang Chen; Heng Wang",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "School of Aerospace Engineering, Xiamen University, Xiamen 361005, China; Key Laboratory for Micro/Nano Technology and System of Liaoning Province, Dalian University of Technology, Dalian 116023, China; School of Intelligent Manufacturing (Pen-Tung Sah Institute of Micro-Nano Science and Technology), Xiamen University, Xiamen 361105, China; Luoyang Industrial Technology Research Institute, Zhengzhou University, Luoyang 471100, China; School of Materials Science and Engineering, Zhengzhou University, Zhengzhou 450001, China; Department of Engineering, Faculty of Environment, Science and Economy, University of Exeter, Exeter EX4 4QF, UK; State Key Laboratory of Industrial Control Technology, East China University of Science and Technology, Shanghai 200237, China"
@@ -122,7 +290,93 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221396",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221396.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Shaojie Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiaoming Duan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lan Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lin Zhu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ze Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jiafei Gao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jinyu Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yingzhi Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Haobo Shi",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Weizhi Tian",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xingqi Liao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Wen Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiaoxiao Huang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Peigang He",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Delong Cai",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Dechang Jia",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yu Zhou",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "hollow SiC composite nanofibers",
       "liquid–liquid phase separation",
@@ -130,13 +384,13 @@
       "multiscale interfacial structures",
       "wide-temperature-range absorption"
     ],
-    "abstract": "",
-    "research_area": "Inorganic Nanofunctional Materials",
-    "research_area_zh": "无机纳米功能材料",
+    "abstract": "Silicon carbide (SiC) nanofibers are attractive for electromagnetic wave (EMW) absorption in harsh environments, but the controllable construction of hollow architectures and the enhancement of dielectric loss remain challenging. Herein, phase-separation-enabled hollow SiC composite nanofibers with multiscale interfacial structures were developed to address these issues. By combining phase-field simulations with experiments, this study identified liquid–liquid phase separation as the key factor governing radial compositional segregation and hollow-fiber formation, enabling controllable regulation of the phase constitution, defect density, and interfacial structure through the precursor ratio. The hollow architecture, together with the resulting multiscale interfaces and abundant defects, synergistically enhanced dielectric loss and improved impedance matching. At a polyvinylpyrrolidone/polysilazane (PVP/PSN) mass ratio of 2 : 1, the sample obtained a minimum reflection loss (RLmin) of −56.11 dB at 1.53 mm, while the 1 : 1 hollow fiber delivered the broadest effective absorption bandwidth (EAB) of 4.96 GHz at 1.39 mm. After incorporation into an AlPO4 matrix, the optimized fibers enabled stable EMW absorption from 298 to 873 K, with a maximum effective absorption bandwidth of 4.08 GHz in the X-band. This work demonstrates a controllable route for constructing hollow silicon carbide-based fibrous absorbers and provides insight into multiscale interfacial design for EMW absorption over a wide temperature range.",
+    "research_area": "Microwave Absorbing & Transmitting Ceramics",
+    "research_area_zh": "吸波陶瓷与透波陶瓷",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -146,7 +400,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Shaojie Liu; Xiaoming Duan; Lan Wang",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "Key Laboratory of Advanced Aerospace Structural Functional Materials and Preparation Technology, Ministry of Industry and Information Technology, Harbin 150001, China; Institute for Advanced Ceramics, School of Materials Science and Engineering, Harbin Institute of Technology, Harbin 150001, China; School of Materials Science and Engineering, Harbin Institute of Technology, Harbin 150001, China; Beijing Xinghang Electromechanical Equipment Co., Ltd., Beijing 100074, China; School of Materials Science and Engineering, Harbin Institute of Technology at Shenzhen, Shenzhen 518055, China; College of Materials Science and Chemical Engineering, Harbin Engineering University, Harbin 150001, China"
@@ -160,7 +414,48 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221395",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221395.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Xiaoyu Wu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Junqi Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ning Guan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ning Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Qingfeng Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Huaicheng Xiang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ying Tang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Liang Fang",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "microwave dielectric ceramics",
       "structural evolution",
@@ -168,13 +463,13 @@
       "near-zero temperature coefficient of resonant frequency (τf)",
       "dielectric resonator antenna"
     ],
-    "abstract": "",
-    "research_area": "Microwave Absorbing & Transmitting Ceramics",
-    "research_area_zh": "吸波陶瓷与透波陶瓷",
+    "abstract": "Achieving a near-zero temperature coefficient of resonant frequency (τf) while maintaining an ultrahigh quality factor (Q×f) remains a critical challenge for microwave dielectric ceramics in next-generation 5G/6G communication systems. Herein, we report a configurational entropy engineering strategy that tailors the phase evolution and dielectric properties of (La0.2Ce0.2Nd0.2Sm0.2Eu0.2)1−xBixVO4 (LBV@x, x = 0.05–0.9) ceramics through controlled Bi3+ substitution. By systematically decreasing the configurational entropy from the high-entropy regime (> 1.61R) to the low-entropy regime (0.49R), we trigger a phase transition from tetragonal zircon (I41/amd) to monoclinic scheelite (I2/b) at x > 0.7, driven by the combined effects of large ionic radius mismatch and entropy reduction. The high-entropy ceramic LBV@0.05 exhibits an exceptional Q×f of 96,870 GHz and a τf of −11.9 ppm/°C, whereas near-zero τf values of +8.5 and +10.7 ppm/°C are achieved in the single-phase zircon LBV@0.1 and the zircon-scheelite composite LBV@0.8, respectively, thereby effectively mitigating the conventional trade-off between high Q×f and temperature stability and offering a tunable pathway to balance these two critical parameters. τf exhibits a nonmonotonic dependence on Bi3+ content, transitioning from −11.9 ppm/°C (x = 0.05) to +132.0 ppm/°C (x = 0.7) and then to −195.7 ppm/°C (x = 0.9), attributed to the competing effects of the linear expansion coefficient, ionic polarizability, and dielectric anharmonicity. Furthermore, a C-band dielectric resonator antenna fabricated from LBV@0.1 demonstrates a peak gain of 6.88 dBi, a simulated radiation efficiency of 95.25%, and a bandwidth of 269 MHz at 5.449 GHz, validating the practical viability of these materials.",
+    "research_area": "High-Entropy Ceramics & Processing Technology",
+    "research_area_zh": "高熵陶瓷的制备及工艺技术",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -184,7 +479,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Xiaoyu Wu; Junqi Chen; Ning Guan",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "College of Physics and Electronic Information Engineering & Key Laboratory of Low-dimensional Structural Physics and Application, Education Department of Guangxi Zhuang Autonomous Region, Guilin University of Technology, Guilin 541004, China; School of Mechanical Engineering, Guilin University of Aerospace Technology, Guilin 541004, China; Guangxi Key Laboratory of Optical and Electronic Materials and Devices, College of Materials Science and Engineering, Guilin University of Technology, Guilin 541004, China"
@@ -198,7 +493,53 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221394",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221394.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Junhui Tan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xuanyu Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yuxing Dai",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yi Cheng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiqi Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bao Ou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Guanfu Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bin Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yejing Dai",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "CaBi4Ti4O15",
       "donor–acceptor nonequivalent doping",
@@ -206,13 +547,13 @@
       "domains",
       "piezoelectric properties"
     ],
-    "abstract": "",
+    "abstract": "Bismuth-layer-structured ferroelectrics (BLSFs) are promising candidates for high-temperature piezoelectric applications owing to their intrinsically high Curie temperatures. However, their practical implementation is hindered by the relatively low piezoelectric activity, which is largely associated with the oxygen vacancy-induced pinning of ferroelectric domain walls. Herein, a donor–acceptor defect engineering strategy is proposed to regulate oxygen vacancies and domain structures in CaBi4Ti4O15 through nonequivalent codoping. The simultaneous introduction of Cr3+ and Ta5+ into the B-site can effectively increase the local lattice distortion, reduce the oxygen vacancy concentration, and form defect dipoles to suppress the thermally activated migration of oxygen vacancies, thereby increasing the intrinsic polarization contribution, facilitating domain-wall motion, and enhancing the piezoelectric response. As a result, the optimized CaBi4Ti3.96(Cr1/3Ta2/3)0.04O15 ceramic exhibits a high Curie temperature (Tc) of 792 °C, a direct current (DC) resistivity of 9.5×106 Ω·cm at 500 °C, and a piezoelectric coefficient (d33) of 25.7 pC·N−1, while retaining 23.3 pC·N−1 after annealing at 600 °C. Multiscale structural characterization reveals that the enhanced piezoelectric performance originates from the increased intrinsic polarization contribution and the synergistic regulation of oxygen-vacancy behavior coupled with the formation of high-density stripe domain structures. This work provides an effective defect engineering strategy for developing high-performance BLSF piezoelectric ceramics for harsh-environment applications.",
     "research_area": "Dielectric, Piezoelectric & Ferroelectric Ceramics",
     "research_area_zh": "介电、压电、铁电及功能化耦合材料",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -222,7 +563,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Junhui Tan; Xuanyu Chen; Yuxing Dai",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "School of Materials, Sun Yat-sen University, Shenzhen 518107, China"
@@ -236,7 +577,38 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221393",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221393.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Chao Tang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Siyu Guo",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Rongfei Wei",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiangling Tian",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Fangfang Hu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Hai Guo",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "glass",
       "Ce3+",
@@ -244,13 +616,13 @@
       "scintillator",
       "X-ray imaging"
     ],
-    "abstract": "",
+    "abstract": "Advanced scintillation materials capable of simultaneously delivering ultrahigh efficiency, exceptional stability, and multifunctional X-ray imaging remain elusive because of intrinsic trade-offs in conventional scintillators. Herein, a defect-engineered Ce3+-activated borosilicate glass was developed. It exhibits high internal/external quantum efficiencies of 92.4%/85%, an ultrafast decay lifetime of 142.3 ns, and an X-ray-excited luminescence (XEL) intensity reaching 190% of Bi4Ge3O12 (BGO) after the “bright-burning effect”, setting a new performance benchmark for Ce3+-activated glass scintillators. The glass combines remarkable thermostability, superior environmental durability, and outstanding long-term radiation tolerance. Furthermore, the formation of irradiation-induced Frenkel defects enables the unprecedented integration of efficient scintillation and persistent information retention into a single material. Consequently, the glass supports high-resolution multifunctional X-ray imaging across real-time (22.1 lp/mm), time-lapse (12 lp/mm), dynamic, high-temperature, and underwater modes. This work advances Frenkel defect engineering in amorphous scintillators and provides a viable route toward next-generation intelligent X-ray imaging under complex conditions.",
     "research_area": "Transparent & Luminescent Ceramics",
     "research_area_zh": "透明陶瓷与发光陶瓷",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -260,7 +632,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Chao Tang; Siyu Guo; Rongfei Wei",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "Department of Physics, College of Physics and Electronic Information Engineering, Zhejiang Normal University, Jinhua 321004, China; Yangtze Delta Region Institute (Quzhou), University of Electronic Science and Technology of China, Quzhou 324000, China"
@@ -274,20 +646,66 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221392",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221392.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Yinlin Chang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jingyuan Rao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Tao Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ye Luo",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chuang Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Heqing Shi",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jiayu Tan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Dewen Tang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zetian Tao",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "Sr anchoring",
       "gradient shell architecture",
       "strontium segregation",
       "reversible protonic ceramic electrochemical cell (R-PCEC)"
     ],
-    "abstract": "",
-    "research_area": "Other",
-    "research_area_zh": "其他",
+    "abstract": "Strontium segregation remains a critical challenge for Sr-containing double perovskite cathodes, wherein outward-migrating Sr species accumulate at the surface and severely deteriorate interfacial electrochemical kinetics in reversible protonic ceramic electrochemical cells (R-PCECs). Herein, we develop a Sr-anchoring-driven interfacial catalytic architecture on Sr2Fe1.5Mo0.5O6−δ (SFM) via vanadium-assisted near-surface phase engineering. The incorporation of V introduces Lewis-acidic centers that effectively immobilize migrating Sr species and simultaneously induce the in situ reconstruction of a nanoscale SrMoO4/SrVO3 (SMO/SVO) heterointerface. More importantly, this reconstructed interface functions as a catalytically active region with enhanced electronic delocalization and optimized oxygen defect chemistry, which collectively promote oxygen adsorption, dissociation, and charge-transfer kinetics. The gradient shell architecture not only suppresses detrimental Sr segregation but also establishes fast and continuous pathways for coupled ion–electron transport across the interface. Electrochemical impedance and distribution of relaxation time (DRT) analyses reveal substantially reduced polarization resistance and decreased activation energy, indicating accelerated oxygen electrocatalysis. Consequently, the V-modified Sr2Fe1.5Mo0.5O6−δ-Vx (SFM-V) cathode exhibits markedly enhanced reversible electrochemical performance compared to pristine SFM, delivering a peak power density of 1.23 W·cm−2 at 650 °C together with high electrolysis activity and robust cycling stability, ranking among state-of-the-art SFM-based air electrodes for R-PCECs. This work demonstrates that Sr-anchoring interfacial engineering is an effective strategy to stabilize perovskite cathodes while maintaining fast interfacial kinetics.",
+    "research_area": "Energy Conversion & Storage Materials",
+    "research_area_zh": "能源转换与能源存储材料",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -297,7 +715,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Yinlin Chang; Jingyuan Rao; Tao Liu",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "School of Resources, Environment and Safety Engineering, University of South China, Hengyang 421001, China; School of Mechanical Engineering, University of South China, Hengyang 421001, China; † Yinlin Chang and Jingyuan Rao contributed equally to this work."
@@ -311,7 +729,58 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221391",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221391.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Mengran Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yuru Ji",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Heng Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xuefei Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jingzhang Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jieyi Zhao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhe Tang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jianhua Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Peng-An Zong",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chunlei Wan",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "two-dimensional",
       "thermoelectric",
@@ -319,13 +788,13 @@
       "electromagnetic interference shielding",
       "flexible electronic device"
     ],
-    "abstract": "",
+    "abstract": "Developing flexible electronics that integrate multimodal sensing, bias-free signal generation, and electromagnetic interference (EMI) shielding is critical for wearable health monitoring, artificial intelligence, and human–computer interaction. Semiconducting Mo2TiC2Tx MXene films show promise for flexible thermoelectrics and EMI shielding, but their relatively low electrical conductivity restricts both the power factor (PF) and the overall EMI shielding effectiveness (SE). Here, we report a van der Waals heterostructure film of Mo2TiC2Tx/TaS2 fabricated via intercalation–exfoliation followed by vacuum-assisted filtration. Heterointerface engineering simultaneously enhances thermoelectric performance and EMI shielding. The electrical conductivity reaches 878.3 S·cm−1 (~23-fold enhancement), and the PF reaches 14.4 μW·m−1·K−2 (~4-fold), while the EMI SE improves from 14.1 to 40.6 dB. The film enables dual-mode sensing free from crosstalk, temperature detection via the Seebeck effect and pressure sensing via piezoresistive response, while maintaining stable signal fidelity under external EMI. Furthermore, the film exhibits photothermoelectric and Joule-heating responses. Integrated with a wireless acquisition module for signal readout and transmission, the sensor enables real-time transmission of temperature and pressure signals. This work provides a strategy for designing flexible heterostructures that synergistically combine bias-free signal generation, multimodal sensing, EMI resilience, and multistimulus responsiveness for next-generation smart electronics.",
     "research_area": "MAX Phase, MAB Phase & 2D Derivatives",
     "research_area_zh": "MAX相、MAB相及其二维衍生物",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -335,7 +804,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Mengran Chen; Yuru Ji; Heng Liu",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "College of Materials Science and Engineering, Nanjing Tech University, Nanjing 210009, China; Advanced Institute for Materials Research (WPI-AIMR), Tohoku University, Sendai 980-8577, Japan; State Key Laboratory of New Ceramics and Fine Processing, School of Materials Science and Engineering, Tsinghua University, Beijing 100084, China; College of Electrical Engineering and Control Science, Nanjing Tech University, Nanjing 210009, China"
@@ -349,7 +818,43 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221390",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221390.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Liangliang Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiaofeng Jia",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lei Zhao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Dong Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xing Jin",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Songlin Ran",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhaoyang Wu",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "Al2O3–TiC",
       "particle size grading",
@@ -357,13 +862,13 @@
       "percolation threshold",
       "electrical discharge machining machinability"
     ],
-    "abstract": "",
+    "abstract": "Electrically conductive composite ceramics face a critical trade-off where increasing the phase domain size ratio between the insulating matrix and the conductive phase theoretically enhances conductivity but practically hinders densification. The resulting porosity inevitably degrades both mechanical and electrical properties. To address this limitation, a matrix particle size grading strategy is proposed using the Al2O3–TiC system as a model. The incorporation of nano-Al2O3 into a micro-Al2O3 matrix triggers a synergistic microstructural evolution. Specifically, nano-Al2O3 particles fill interparticle spaces to promote densification and may pin TiC grain boundaries, thereby contributing to the refinement of the conductive phase domains. Concurrently, the micro-Al2O3 phase domains coarsen at the expense of nano-Al2O3, maximizing the phase domain size disparity and favoring the formation of a continuous three-dimensional (3D) TiC network. With 10 vol% nano-Al2O3 addition, the calculated effective percolation threshold drops from 15.54 vol% to 10.20 vol%, achieving an electrical conductivity of 4.02×104 S/m. Consequently, the composite exhibits enhanced electrical discharge machining (EDM) performance, achieving a material removal rate (MRR) of 9.50 mm2/min alongside high surface quality. This strategy offers a robust framework for developing advanced conductive ceramics tailored for EDM applications.",
     "research_area": "Processing Technology (Powder, Forming, Sintering, Joining)",
     "research_area_zh": "工艺技术 (粉体、成型、烧结、连接等)",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -373,7 +878,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Liangliang Liu; Xiaofeng Jia; Lei Zhao",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "Advanced Ceramics Research Center, School of Materials Science and Engineering, Anhui University of Technology, Maanshan 243032, China; School of Metallurgical Engineering, Anhui University of Technology, Maanshan 243032, China"
@@ -387,7 +892,68 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221389",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221389.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Anshu Kumari",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Shuanglin Zheng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Saroj Karki",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Linfeng Yu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chuancheng Duan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Idris Temitope Bello",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Nishya Mohamed Raseek",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "John W. Peters",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Madeline Van Winkle",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Sarah Shulda",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yuqi Geng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Hanping Ding",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "protonic ceramic electrochemical cell",
       "BZY electrolyte",
@@ -395,13 +961,13 @@
       "synergistic cosintering",
       "defect-structure coupling, oxygen vacancy engineering"
     ],
-    "abstract": "",
-    "research_area": "Other",
-    "research_area_zh": "其他",
+    "abstract": "Refractory BaZrO3-based protonic ceramics offer outstanding chemical stability for protonic ceramic electrochemical cells but require sintering temperatures exceeding 1550 °C because of sluggish cation diffusion, leading to detrimental Ba volatilization, electrode coarsening, and microstructural degradation. Here, we report low-temperature processing of BaZr0.8Y0.2O3−δ (BZY) at only 1350 °C through a cooperative interfacial cosintering strategy enabled by defect-structure coupling across the electrolyte/support interface. Zinc incorporation increases the oxygen-vacancy concentration and is accompanied by enhanced sintering kinetics within the BZY electrolyte, while a Ni-modified BaCe0.7Zr0.1Y0.1Yb0.1O3−δ (BCZYYb) support promotes cooperative membrane densification. Electron paramagnetic resonance and X-ray photoelectron spectroscopy confirm enhanced oxygen vacancy formation, while the reduced thermal budget suppresses Ba evaporation and Ni coarsening, producing a fully dense electrolyte with a proton conductivity of ~0.01 S·cm−1 at 550 °C. The resulting cells deliver reversible electrochemical operation with electrolysis current densities reaching −4 A·cm−2 at 1.5 V and exceptional durability, exhibiting an ohmic degradation rate of only 0.012% h−1. This work establishes a defect-chemistry-guided, scalable processing strategy for overcoming diffusion-limited sintering in refractory protonic ceramics and provides a broadly applicable route toward low-temperature manufacturing of advanced solid-state electrochemical devices.",
+    "research_area": "Processing Technology (Powder, Forming, Sintering, Joining)",
+    "research_area_zh": "工艺技术 (粉体、成型、烧结、连接等)",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -411,7 +977,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Anshu Kumari; Shuanglin Zheng; Saroj Karki",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "School of Aerospace and Mechanical Engineering, University of Oklahoma, Norman OK 73019, USA; Department of Chemical Engineering, University of Utah, Salt Lake City, Utah 84112, USA; Department of Chemistry and Biochemistry, University of Oklahoma, Norman OK 73019, USA; Materials Science Center, National Laboratory of the Rockies, Golden CO 80401, USA; † Anshu Kumari and Shuanglin Zheng contributed equally to this work."
@@ -425,7 +991,53 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221388",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221388.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Jun Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Peng Zhao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiaofang Luo",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Hairong Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Shuo Zhou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Kui Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chunhua Liu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yujun Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bin Tang",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "dielectric energy storage",
       "charged defects",
@@ -433,13 +1045,13 @@
       "oxygen vacancy transport kinetics",
       "first-principles calculations"
     ],
-    "abstract": "",
-    "research_area": "Energy Conversion & Storage Materials",
-    "research_area_zh": "能源转换与能源存储材料",
+    "abstract": "Lead-free relaxor ferroelectric ceramics are suitable for pulse energy storage. Achieving both high energy storage density and efficiency is crucial for research. Herein, a (1−x)(0.5Sr0.7Bi0.2TiO3–0.5K0.5Bi0.5TiO3)–xNaTaO3 relaxor ferroelectric ceramic is fabricated to optimize microstructures and energy storage behavior based on synergistic regulation engineering of charged defects at multi-sites. Na+ doping at the A-site contributes to polymorphic polarization; Ta5+ doping at the B-site refines the grain and increases the electrical resistance; and the transport of oxygen vacancy charged defects are significantly suppressed at the O-site through ion doping and the formation of a Bi2Ti2O7-based insulating phase. The introduction and synergistic regulation of these charged defects enhance the ionic and charge disorder and configurational entropy and induce more small-sized polar structures, resulting in enhanced relaxor ferroelectricity and delayed polarization saturation. Meanwhile, the micromorphology is improved, resulting in enhanced electrical insulation. Consequently, the polarization and breakdown behavior are optimized. 0.9(0.5Sr0.7Bi0.2TiO3–0.5K0.5Bi0.5TiO3)–0.1NaTaO3 exhibits low remnant polarization, high breakdown strength, and maximum polarization and achieves a high energy storage density of 5.68 J/cm3 with a high efficiency of 88.1% under a moderate operating electric field of 490 kV/cm and excellent temperature stability (−50–150 °C), frequency stability (10–500 Hz), and cycling stability. Meanwhile, the sample shows good pulsed charge–discharge properties with thermal stability and a long cycle life (105 cycles at 25 and 150 °C). Therefore, this sample demonstrates promising potential for pulse energy storage, and this study offers a novel strategy and mechanism for the design and optimization of advanced energy storage ceramics.",
+    "research_area": "Dielectric, Piezoelectric & Ferroelectric Ceramics",
+    "research_area_zh": "介电、压电、铁电及功能化耦合材料",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -449,7 +1061,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Jun Yang; Peng Zhao; Xiaofang Luo",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "Institute of Artificial Intelligence Applications, Yunnan Open University, Kunming 650599, China; College of Robotics Science and Engineering, Taiyuan University of Technology, Taiyuan 030024, China; College of Materials Science and Engineering, Taiyuan University of Technology, Taiyuan 030024, China; School of Artificial Intelligence, Yunnan Open University, Kunming 650599, China; College of Physics and Optoelectronics, Taiyuan University of Technology, Taiyuan 030024, China; School of Materials and Environmental Engineering, Chengdu Technological University, Chengdu 611730, China; National Engineering Research Center of Electromagnetic Radiation Control Materials, University of Electronic Science and Technology of China, Chengdu 611731, China; National Key Laboratory of Electronic Thin Films and Integrated Devices, University of Electronic Science and Technology of China, Chengdu 611731, China"
@@ -463,7 +1075,53 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221387",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221387.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Lin Ge",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiaole Yu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xinyuan Zhao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bingyu He",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Maoyi Hua",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yue Luo",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ziru Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jida Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Sheng Cui",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "protonic ceramic cells (PCCs)",
       "proton-coupled oxygen-reduction reaction (PC-ORR)",
@@ -471,13 +1129,13 @@
       "in situ",
       "heterogeneous interfaces"
     ],
-    "abstract": "",
-    "research_area": "Other",
-    "research_area_zh": "其他",
+    "abstract": "Conventional oxygen electrode designs for protonic ceramic cells (PCCs) predominantly rely on the empirical notion that maximizing specific surface area inherently enhances electrochemical performance. However, this paradigm overlooks the critical mismatch between the electrode microstructure and the intrinsic rate-determining step (RDS) of the proton-coupled oxygen-reduction reaction (PC-ORR). In this study, we present a mechanism-driven microstructure engineering strategy that deliberately favors large-particle architectures over nanoscale morphologies to optimize performance when proton transport, rather than surface reaction kinetics, governs the electrode process. By employing Sc–Ce co-doping in BaCoO3, Sc stabilizes the cubic perovskite lattice, while supersaturated Ce induces spontaneous in situ phase reconstruction, yielding a dual-phase composite electrode composed of ~80 wt% Co-rich cubic catalytic framework and ~20 wt% BaCeO3-based nanoscale proton-conducting fillers. Comprehensive electrode reaction pathway analysis reveals that Ce doping shifts the proton migration mechanism from hydration-dehydration to hydrogenation-dehydrogenation, thereby repositioning the RDS to be proton transport-dominated rather than surface-ORR-controlled. Guided by this insight, micrometer-sized particles are employed to establish continuous proton conduction channels. The optimized BaCo0.7Sc0.1Ce0.2O3−δ electrode demonstrates an ultralow polarization resistance of 0.138 Ω·cm2 at 600 °C, stable operation exceeding 120 h, a peak power density of 2.28 W·cm−2 in fuel cell (FC) mode, and an electrolysis current density of 2.96 A·cm−2 at 700 °C, performance metrics that surpass most reported Co-based PCC oxygen electrodes. This work establishes a broadly applicable, mechanism-aligned microstructure design paradigm, challenging the assumption that a high surface area is invariably the dominant design parameter. This study provides critical guidance for the rational development of advanced protonic ceramic electrochemical devices.",
+    "research_area": "Energy Conversion & Storage Materials",
+    "research_area_zh": "能源转换与能源存储材料",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -487,7 +1145,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Lin Ge; Xiaole Yu; Xinyuan Zhao",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "College of Materials Science and Engineering, Nanjing Tech University, Nanjing 211816, China"
@@ -498,10 +1156,71 @@
     "year": 2026,
     "volume": "15",
     "issue": "11",
-    "type": "Review",
+    "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221386",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221386.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Yihan Liang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Bo Wen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Hao Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xinyu Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhouquan Hu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Qingqing Cao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yanchun Zhou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Siqi Xiang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chengwen Bin",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Man Jiang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Qingguo Feng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chunfeng Hu",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "MAB phases",
       "nanolaminated transition metal borides",
@@ -509,13 +1228,13 @@
       "MBenes",
       "structure–property relationship"
     ],
-    "abstract": "",
+    "abstract": "MAB phases comprise a diverse family of layered ternary and quaternary transition metal borides and related 211-type MAX borides. Conventional MAB phases contain transition-metal–boron structural units separated by A-containing layers; in many Al-containing members, strong M–B and, where present, B–B interactions coexist with relatively weak A-related interactions, producing anisotropic mechanical and transport behavior. Selected MAB phases combine high hardness, damage tolerance, electrical and thermal conductivity, oxidation resistance, crack-healing capability, or radiation tolerance, although these properties depend on composition, structure, phase purity, and processing history. Some of these phases can also serve as precursors for topochemical synthesis of two-dimensional MBenes, which have been investigated for energy storage, electrocatalysis, sensing, and optoelectronic applications. This review traces the historical development of the MAB phase field, establishes an operational scope and classification framework for conventional MAB phases and related subfamilies, and describes the structural diversity arising from stoichiometry, crystal symmetry, boron-network topology, and chemical ordering. It surveys computational approaches for evaluating thermodynamic, dynamical, and mechanical stability and for predicting intrinsic properties, and critically examines experimental synthesis routes for powders, dense bulks, single crystals, thin films, coatings, and selected MBene derivatives. The review further evaluates mechanical, thermophysical, high-temperature, tribological, radiation-related, and functional properties with attention to sample state and measurement conditions. The review relates composition, structure, bonding, processing, and performance to the opportunities and limitations for practical applications of MAB phases and MBenes.",
     "research_area": "MAX Phase, MAB Phase & 2D Derivatives",
     "research_area_zh": "MAX相、MAB相及其二维衍生物",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -525,7 +1244,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Yihan Liang; Bo Wen; Hao Zhang",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "Key Laboratory of Advanced Technologies of Materials, Ministry of Education, School of Materials Science and Engineering, Southwest Jiaotong University, Chengdu 610031, China; Suzhou Laboratory, Suzhou 215000, China; School of Materials Science and Engineering, Tsinghua University, Beijing 100084, China; School of Integrated Circuit Science and Engineering, Southwest Jiaotong University, Chengdu 611756, China; School of Chemistry, Southwest Jiaotong University, Chengdu 610031, China"
@@ -539,20 +1258,66 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221385",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221385.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Yixiu Luo",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xinyu Gao",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ziyu Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Cui Zhou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jiemin Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Tiefeng Du",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Luchao Sun",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jingyang Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ying Xiong",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "high-entropy rare-earth disilicates",
       "phase composition",
       "machine learning (ML)",
       "environmental barrier coatings (EBCs)"
     ],
-    "abstract": "",
+    "abstract": "The targeted design of multi-rare-earth (RE)-principal-component RE2Si2O7 disilicates ((nRExi)2Si2O7) for environmental barrier coating (EBC) applications requires customizing the multi-RE compositions to achieve maximal optimization of the target properties. A critical prerequisite is the retention of a stable β- or γ-polymorphic phase under high-temperature service conditions. This, however, is challenged by their rich polymorphic phases, which vary with the elemental properties of the RE cationic sites. In this study, a random forest (RF) model with high accuracy is developed to classify the four types of phase composition—single-β, single-γ, single-δ/mixed δ + γ, and separate phase—identifying the average RE3+ cationic radius ( r¯) and the deviation of RE3+ cationic radius ( σr) as the most influential factors. The well-trained model is validated by predicting the phase compositions of (Gdx1Hox2Ybx3Lux4)2Si2O7 and (Ndx1Hox2Ybx3Lux4)2Si2O7 systems, supported by experimental characterization of representative compositions. High-throughput density functional theory (DFT) calculations reveal that the formation of their phases correlates with the low energy costs to accommodate configurational randomness into the multicomponent system, characterized by rapid convergence of the configurational entropy of mixing (Sconfig) with increased excitation energy. The quantitative design criteria for single-phase β-(nRExi)2Si2O7 and γ-(nRExi)2Si2O7 disilicates are established: (i)  r¯ < 0.885 Å for β-polymorphs and 0.885 Å <  r¯ < 0.900 Å for γ-polymorphs; (ii) sufficiently small  σr, whose upper bound increases monotonically with  r¯, reaching  σr ≈ 0.04 in the vicinity of  r¯ ≈ 0.885 and 0.900 Å. This work provides an investigation paradigm enabling the targeted design of (nRExi)2Si2O7 EBC candidates.",
     "research_area": "Thermal & Environmental Barrier Coatings",
     "research_area_zh": "热障涂层、环境障涂层及其他保护性涂层",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -562,7 +1327,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Yixiu Luo; Xinyu Gao; Ziyu Wang",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, Chinese Academy of Sciences, Shenyang 110016, China; School of Materials Science and Engineering, University of Science and Technology of China, Shenyang 110016, China; Institute of Coating Technology for Hydrogen Gas Turbines, Liaoning Academy of Materials, Shenyang 110167, China; AECC Shenyang Liming AERO-ENGINE Science and Technology Co., Ltd., Shenyang 110043, China"
@@ -576,7 +1341,33 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221384",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221384.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Yanwei Huang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Biao Yi",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Guangfan Tan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiuhong Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yingchun Zhang",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "Li2Si2O5",
       "interlocking layered structure",
@@ -585,13 +1376,13 @@
       "high flexural strength",
       "microstrip patch antenna"
     ],
-    "abstract": "",
-    "research_area": "Microwave Absorbing & Transmitting Ceramics",
-    "research_area_zh": "吸波陶瓷与透波陶瓷",
+    "abstract": "Achieving low relative permittivity (εr) together with high mechanical reliability remains a key challenge for low-temperature co-fired ceramic (LTCC) substrates used in high-frequency communication and electronic packaging. Herein, single-phase Li2Si2O5 ceramics with a stable crystal framework and an interlocked layered microstructure are developed as low-permittivity LTCC substrate candidates. Their microwave and terahertz dielectric properties and mechanical performance are systematically investigated for the first time. The Li2Si2O5 ceramic sintered at 960 °C exhibits a low εr (4.86±0.01), high quality factor (Q×f = 105,420±366 GHz at 19.5 GHz and 175,131 GHz at 1 THz), and a moderate temperature coefficient of resonant frequency (τf = −24.84±1.0 ppm/°C). Meanwhile, it achieves a hardness of 8.34±0.05 GPa, a flexural strength of 320.72±5.0 MPa, and a fracture toughness of 2.49±0.06 MPa·m1/2, demonstrating its robust mechanical reliability. Furthermore, based on the Phillips–van Vechten–Levine (P–V–L) theory, the structure–property relationship between chemical bonding parameters and dielectric response is established. The ionicity of Li–O bonds is found to primarily govern εr, whereas the covalent character of Si–O bonds plays a dominant role in reducing intrinsic dielectric loss and regulating temperature stability, providing a theoretical basis for performance optimization. To further assess practical applicability, a 2.45 GHz microstrip patch antenna is designed using Li2Si2O5+1 wt% LiF ceramic as the substrate. The simulated antenna possesses a high radiation efficiency of 90.64%, a gain of 5.60 dBi, and good impedance matching. These results confirm that Li2Si2O5 ceramics offer a promising combination of low εr, low loss, and mechanical robustness for high-frequency electronic packaging and Internet of Things (IoT) devices.",
+    "research_area": "Room-Temperature, High-Temperature & UHT Structural Ceramics",
+    "research_area_zh": "室温、高温及超高温结构陶瓷",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -601,7 +1392,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Yanwei Huang; Biao Yi; Guangfan Tan",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "School of Materials Science and Engineering, University of Science and Technology Beijing, Beijing 100083, China; Institutional Center for Shared Technologies and Facilities, Institute of Process Engineering, Chinese Academy of Sciences, Beijing 100190, China"
@@ -615,7 +1406,83 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221383",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221383.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Wenhua Tong",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yanru Shen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Pengjie Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Chen Yang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Ying Jiang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Feng Wang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Suwei Dai",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Shuyi Huang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhankun Pan",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jinhua Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Weiwei Li",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yongsheng Zhou",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yuchun Sun",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Lida Che",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Xiang Wang",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "5Y–ZrO2 ceramics",
       "projection microstereolithography",
@@ -624,13 +1491,13 @@
       "ultrathin dental veneers",
       "mechanical and optical properties"
     ],
-    "abstract": "",
-    "research_area": "Additive Manufacturing & 3D/4D Printing",
-    "research_area_zh": "增材制造及3D/4D打印技术",
+    "abstract": "Projection microstereolithography (PμSL) enables individualized zirconia ceramic restorations with complex freeform geometries and hundred-micrometer-scale thicknesses. However, PμSL-printed ceramics often retain residual porosity, interlayer heterogeneity, and printing-induced defects after debinding, which limits full densification by conventional pressureless sintering. This limitation is particularly critical for ultrathin veneers because their reduced load-bearing thickness and intricate anatomical geometries increase sensitivity to residual pores, layer defects, and dimensional deviations. Although higher sintering temperatures can promote diffusion-driven densification, they also accelerate grain coarsening, which is detrimental to 5Y–ZrO2 ceramics with limited transformation-toughening capability. Here, an isotropic pressure-assisted densification (iPAD) strategy was developed to regulate densification, defect chemistry, and microstructural uniformity in PμSL-printed 5Y–ZrO2 ceramics. In this process, the PµSL-printed specimens were first presintered and then further densified at elevated temperature under isotropic argon pressure to promote residual pore closure and improve the overall properties of the ceramics. The optimized iPAD-treated ceramics achieved a relative density of 98.90%, together with a flexural strength of 951.30±71.05 MPa, a Vickers hardness of 13.60±0.07 GPa, a fracture toughness of 4.06±0.30 MPa·m1/2 and a transmittance of 56.15%±1.11% at 555 nm. X-ray photoelectron spectroscopy (XPS), electron paramagnetic resonance (EPR) spectroscopy, transmission electron microscopy (TEM), and nanoindentation analyses reveal that the complete iPAD route results in a lower relative abundance of oxygen-vacancy-related defect states, reduces defect-related scattering centers, and improves nanoscale mechanical uniformity. For ~80 µm zirconia veneers, iPAD increased the fracture load by approximately 35% while maintaining high manufacturing accuracy. This work provides a defect-regulated densification paradigm for high-reliability PμSL-printed 5Y–ZrO2 ultrathin dental veneers.",
+    "research_area": "Room-Temperature, High-Temperature & UHT Structural Ceramics",
+    "research_area_zh": "室温、高温及超高温结构陶瓷",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -640,7 +1507,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Wenhua Tong; Yanru Shen; Pengjie Zhang",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "Center of Digital Dentistry, Department of Prosthodontics, Peking University School and Hospital of Stomatology & National Center for Stomatology & National Clinical Research Center for Oral Diseases & National Engineering Research Center of Oral Biomaterials and Digital Medical Devices & Beijing Key Laboratory of Digital Stomatology & NHC Key Laboratory of Digital Stomatology & Key Laboratory of Digital Stomatology, Chinese Academy of Medical Sciences & NMPA Key Laboratory for Dental Materials, Beijing 100081, China; Department of Prosthodontics, Peking University School and Hospital of Stomatology, National Center for Stomatology, National Engineering Research Center of Oral Biomaterials and Digital Medical Devices, National Clinical Research Center for Oral Disease, Beijing Key Laboratory of Digital Stomatology, Research Center of Engineering and Technology for Computerized Dentistry, Ministry of Health, Beijing 100081, China; CISRI HIPEX Technology Co., Ltd., Beijing 100081, China; BMF Nano Material Technology Co., Ltd., Shenzhen 518017, China; † Wenhua Tong, Yanru Shen, and Pengjie Zhang contributed equally to this work."
@@ -654,7 +1521,63 @@
     "type": "Research Article",
     "url": "https://www.sciopen.com/article/10.26599/JAC.2026.9221382",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/JAC.2026.9221382.pdf",
-    "authors": [],
+    "authors": [
+      {
+        "name": "Pengte Ma",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Boyu Ping",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zhen Zhai",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yazi Lu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Boyu Sun",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Jingwen Zheng",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Fei Fang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Yubin Zhang",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Miaoqing Chen",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Zaisheng Zhu",
+        "email": "",
+        "institution": ""
+      },
+      {
+        "name": "Youbing Li",
+        "email": "",
+        "institution": ""
+      }
+    ],
     "keywords": [
       "electromagnetic wave (EMW) absorption",
       "V2GaC1−xNx solid solution",
@@ -662,13 +1585,13 @@
       "dielectric polarization",
       "impedance matching"
     ],
-    "abstract": "",
+    "abstract": "The increasing proliferation of 5G/6G communication systems and artificial intelligence technologies has intensified electromagnetic pollution, creating an urgent demand for lightweight, efficient, and thermally stable electromagnetic wave (EMW) absorbers. MAX phases have emerged as promising candidates owing to their unique layered structures and excellent electrical conductivity; however, performance optimization has largely focused on M- and A-site engineering, while X-site regulation remains largely unexplored. Herein, a series of X-site nitrogen-substituted MAX phases, V2GaC1−xNx (x = 0.25, 0.5, 0.75, and 1), were successfully synthesized, and their EMW absorption behaviors were systematically investigated. Benefiting from nitrogen-induced modulation of the electronic structure and dielectric response, V2GaC0.75N0.25 achieved an exceptional minimum reflection loss (RLmin) of −71.87 dB at an ultrathin thickness of 1.26 mm, while V2GaC0.25N0.75 exhibited a maximum effective absorption bandwidth (EAB) of 5.2 GHz. Furthermore, efficient EMW attenuation covering the entire 2–18 GHz frequency range was achieved through thickness modulation. Notably, pre-oxidized V2GaN still maintained excellent microwave absorption performance when measured at room temperature after oxidation treatment at 500 °C, exhibiting an RLmin of −60.89 dB and an EAB of 3.59 GHz, demonstrating excellent thermal stability of its electromagnetic response. This work demonstrates that X-site nitrogen engineering can effectively regulate the electromagnetic response of the V2GaC MAX phase, providing a compositional strategy for the design of high-performance V2GaC microwave absorbers while offering valuable theoretical insights for X-site engineering in other MAX-phase systems.",
     "research_area": "MAX Phase, MAB Phase & 2D Derivatives",
     "research_area_zh": "MAX相、MAB相及其二维衍生物",
     "received": "",
     "revised": "",
     "accepted": "",
-    "published": "",
+    "published": "1 November 2026",
     "views": "",
     "downloads": "",
     "citations_crossref": "",
@@ -678,7 +1601,7 @@
     "altmetric": "",
     "corresponding_author": "",
     "corresponding_email": "",
-    "corresponding_authors": "",
+    "corresponding_authors": "Pengte Ma; Boyu Ping; Zhen Zhai",
     "corresponding_emails": "",
     "funding": "';\n              for (var fs = 0; fs ' +\n                  fullTextInfo['fundingStatements'][fs] +\n                  '",
     "institutions": "State Key Laboratory of Radiation Medicine and Protection, School for Radiological and Interdisciplinary Sciences (RAD-X) and Collaborative Innovation Center of Radiation Medicine of Jiangsu Higher Education Institutions, Soochow University, Suzhou 215123, China; College of Mechanical Engineering, Ningbo University of Finance and Economics, Ningbo 315175, China; Ningbo Key Laboratory of Smart Agricultural Technology and Equipment, Ningbo 315175, China; † Pengte Ma, Boyu Ping, Zhen Zhai, and Yazi Lu contributed equally to this work."
