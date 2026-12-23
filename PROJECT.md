@@ -41,9 +41,13 @@ JAC_Year/
 │   ├── md_to_json.py           # Markdown → JSON（网页数据生成）
 │   ├── generate_markdown.py    # 数据库 → Markdown
 │   ├── backup.py               # 数据库备份
+│   ├── sciopen_scraper.py      # SciOpen 文章抓取
+│   ├── scrape_full_article_v2.py # 全文抓取（v2）
+│   ├── export_ris.py           # RIS 导出
+│   ├── classify_articles.py    # 文章分类
+│   ├── check_data.py           # 数据检查
 │   └── ...
-├── tests/                      # 测试
-└── archive/                    # 归档的旧脚本
+└── tests/                      # 测试
 ```
 
 ---
@@ -232,3 +236,4 @@ python src/server.py
 | 2026-09-02 | 添加 GitHub Pages 网页版 |
 | 2026-09-02 | 增强：摘要提取、导出功能、UI 美化 |
 | 2026-09-02 | 修复：文章类型、浅橙色主题、折叠功能 |
+| 2026-12-23 | 清理：删除 archive/ 旧归档、移除 25 个调试脚本、根目录脚本归入 scripts/ |
